@@ -16,7 +16,7 @@ The purpose of this lab is to convert Morse code into ASCII characters and trans
 
 ## Morse-to-UART Block Diagram
 
-![Morse-to-UART Block Diagram](Diagram/Morse-to-UART%20Block%20Diagram.png)
+![Morse-to-UART Block Diagram](Diagram/Morse-to-UART%20Block%20Diagram.png)(https://github.com/jmasangkay/ECE3300-Lab12/blob/main/Diagram/Morse-to-UART%20Block%20Diagram.png)
 
 ## Board Controls
 
