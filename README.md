@@ -61,7 +61,7 @@ The decoded Morse code characters were successfully
 transmitted from the Nexys A7-100T FPGA to PuTTY
 using UART communication at 9600 baud through COM5.
 
-![PuTTY Terminal Output](Simulations/lab12-putty.png)
+![PuTTY Terminal Output](Simulations/lab12-putty.png)(https://github.com/jmasangkay/ECE3300-Lab12/blob/main/PuTTy/PuTTY.png)
 
 ## Video Demonstration
 
