@@ -55,6 +55,14 @@ The purpose of this lab is to convert Morse code into ASCII characters and trans
 | C | -.-. | Passed |
 | Space | Word Gap | Passed |
 
+## PuTTY Terminal Output
+
+The decoded Morse code characters were successfully
+transmitted from the Nexys A7-100T FPGA to PuTTY
+using UART communication at 9600 baud through COM5.
+
+![PuTTY Terminal Output](Simulations/lab12-putty.png)
+
 ## Video Demonstration
 
 [Watch Lab 12 FPGA Demonstration](https://drive.google.com/file/d/1D0bK2f-QFr8f5biAgkcE_nUuUHMf-urz/view?usp=drivesdk)
