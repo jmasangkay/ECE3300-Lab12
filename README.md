@@ -40,7 +40,7 @@ The purpose of this lab is to convert Morse code into ASCII characters and trans
 
 ### UART Testbench
 ![UART Testbench](Simulations/lab12-1.png)(https://github.com/jmasangkay/ECE3300-Lab12/blob/main/Simulation/Simulation_Lab%2012/Screenshot%202026-12-09%20195151.png) 
-![UART Testbench](Simulations/lab12-1.png)()
+![UART Testbench](Simulations/lab12-1.png)(https://github.com/jmasangkay/ECE3300-Lab12/blob/main/Simulation/Simulation_Lab%2012/Screenshot%202026-12-09%20195202.png)
 
 ### Morse-to-UART Integration Testbench
 ![Integration Testbench](Simulations/lab12-2.png)()
