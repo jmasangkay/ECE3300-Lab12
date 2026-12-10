@@ -44,7 +44,7 @@ The purpose of this lab is to convert Morse code into ASCII characters and trans
 
 ### Morse-to-UART Integration Testbench
 ![Integration Testbench](Simulations/lab12-2.png)(https://github.com/jmasangkay/ECE3300-Lab12/blob/main/Simulation/Simulation_Lab%2012/Screenshot%202026-12-09%20201146.png)
-![Integration Testbench](Simulations/lab12-2.png)()
+![Integration Testbench](Simulations/lab12-2.png)(https://github.com/jmasangkay/ECE3300-Lab12/blob/main/Simulation/Simulation_Lab%2012/Screenshot%202026-12-09%20201159.png)
 
 ## FPGA Testing Results
 
