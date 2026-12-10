@@ -36,15 +36,21 @@ The purpose of this lab is to convert Morse code into ASCII characters and trans
 | Parity | None |
 | Flow Control | None |
 
+
 ## Simulation Results
 
-### UART Testbench
-![UART Testbench](Simulations/lab12-1.png)(https://github.com/jmasangkay/ECE3300-Lab12/blob/main/Simulation/Simulation_Lab%2012/Screenshot%202026-12-09%20195151.png) 
-![UART Testbench](Simulations/lab12-1.png)(https://github.com/jmasangkay/ECE3300-Lab12/blob/main/Simulation/Simulation_Lab%2012/Screenshot%202026-12-09%20195202.png)
+### Part 1: UART Testbench (uart_tb.v)
 
-### Morse-to-UART Integration Testbench
-![Integration Testbench](Simulations/lab12-2.png)(https://github.com/jmasangkay/ECE3300-Lab12/blob/main/Simulation/Simulation_Lab%2012/Screenshot%202026-12-09%20201146.png)
-![Integration Testbench](Simulations/lab12-2.png)(https://github.com/jmasangkay/ECE3300-Lab12/blob/main/Simulation/Simulation_Lab%2012/Screenshot%202026-12-09%20201159.png)
+![Simulation 1](Simulation/Simulation_Lab%2012/Screenshot%202026-12-09%20195151.png)
+
+![Simulation 2](Simulation/Simulation_Lab%2012/Screenshot%202026-12-09%20195202.png)
+
+### Part 2: Morse-to-UART Integration (morse_uart_top_tb.v)
+
+![Simulation 1](Simulation/Simulation_Lab%2012/Screenshot%202026-12-09%20201146.png)
+
+![Simulation 2](Simulation/Simulation_Lab%2012/Screenshot%202026-12-09%20201159.png)
+
 
 ## FPGA Testing Results
 
@@ -57,13 +63,13 @@ The purpose of this lab is to convert Morse code into ASCII characters and trans
 | C | -.-. | Passed |
 | Space | Word Gap | Passed |
 
+
 ## PuTTY Terminal Output
 
-The decoded Morse code characters were successfully
-transmitted from the Nexys A7-100T FPGA to PuTTY
-using UART communication at 9600 baud through COM5.
+The decoded Morse code characters were transmitted from the Nexys A7-100T FPGA to PuTTY through UART communication at 9600 baud using COM5.
 
-![PuTTY Terminal Output](Simulations/lab12-putty.png)(https://github.com/jmasangkay/ECE3300-Lab12/blob/main/PuTTy/PuTTY.png)
+![PuTTY Terminal Output](PuTTy/PuTTY.png)
+
 
 ## Video Demonstration
 
